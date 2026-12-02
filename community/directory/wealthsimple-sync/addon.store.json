@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "wealthsimple-sync",
+  "name": "Wealthsimple Sync",
+  "description": "Unofficial. Sync Wealthsimple investing, crypto, Cash and credit card accounts through the Wealthsimple web API. Imports trades, dividends, interest, transfers and card spending, links transfer pairs, skips activities already imported, and syncs in the background.",
+  "author": {
+    "name": "Oleksandr Zhukov",
+    "url": "https://github.com/AleksandrZhukov"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "broker",
+    "import",
+    "sync",
+    "activities"
+  ],
+  "commercialModel": "external-service-required",
+  "repository": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon",
+  "supportUrl": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon/issues"
+}

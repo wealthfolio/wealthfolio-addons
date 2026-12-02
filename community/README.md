@@ -29,6 +29,7 @@ Listing requirements and the publisher attestation are in
 | WealthTax | advenacodex | active | MIT | SDK 3.6+ | [Repo](https://github.com/advenacodex/wealth-tax) |
 | Skatt (Sweden) | AlexanderBabel | active | MIT | SDK 3.6+ | [Repo](https://github.com/AlexanderBabel/wealthfolio-skatt) |
 | Transfer Finder | Mark Rickert | active | MIT | SDK 3.6+ | [Repo](https://github.com/markrickert/wealthfolio-transfer-finder) |
+| Wealthsimple Sync | Oleksandr Zhukov | active | MIT | SDK 3.6+ | [Repo](https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon) |
 
 Licence and runtime are **derived** from each publisher's repository, not
 declared here — see [community/derived.json](derived.json), refreshed with

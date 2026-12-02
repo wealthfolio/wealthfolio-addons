@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T20:16:36.993Z",
+  "generatedAt": "2026-12-02T16:13:54.022Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -1042,6 +1042,78 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.9.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "wealthsimple-sync": {
+      "id": "wealthsimple-sync",
+      "runtimeId": "wealthsimple-sync",
+      "repository": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon",
+      "defaultBranch": "main",
+      "commit": "65ed7d3e836c2d4f68eb39ed98596b185bdeb1b5",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-02",
+      "manifest": {
+        "name": "Wealthsimple Sync",
+        "version": "1.0.0",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find and create the Wealthfolio accounts that mirror your Wealthsimple accounts"
+          },
+          {
+            "category": "activities",
+            "purpose": "Skip activities already imported, import new ones, fix their times and link transfer legs"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Compare Wealthfolio holdings with Wealthsimple positions after an import"
+          },
+          {
+            "category": "events",
+            "purpose": "Run the positions comparison once Wealthfolio has recalculated holdings"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Store Wealthsimple tokens and let the host attach the bearer token to requests"
+          },
+          {
+            "category": "network",
+            "purpose": "Call the Wealthsimple API (api.production.wealthsimple.com, my.wealthsimple.com only)"
+          },
+          {
+            "category": "spending",
+            "purpose": "Check whether the spending tracker is on and which accounts it tracks"
+          },
+          {
+            "category": "spending-settings",
+            "purpose": "Add newly created Cash and Credit card accounts to the spending tracker when it is enabled"
+          },
+          {
+            "category": "ui",
+            "purpose": "Add the Wealthsimple sidebar item and page"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "api.production.wealthsimple.com"
+          },
+          {
+            "host": "my.wealthsimple.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
       },
       "notices": [],
       "problems": [],
