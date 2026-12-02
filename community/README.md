@@ -12,6 +12,7 @@ Listing requirements and the publisher attestation are in
 | --- | --- | --- | --- | --- | --- |
 | Adanos Sentiment | Adanos | active | MIT | SDK 3.6+ | [Repo](https://github.com/adanos-software/wealthfolio-adanos-sentiment) |
 | Asset Amount & Cash Timeline | bryanrvo1511 | pending | MIT | pre-3.6 — rebuild needed | [Repo](https://github.com/bryanrvo/Asset-amount-Cash-Timeline-add-on) |
+| Australian Investor Toolkit | bubbletroubles | active | MIT | SDK 3.6+ | [Repo](https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit) |
 | Broker Importer | waldonso2 | active | MIT | SDK 3.6+ | [Repo](https://github.com/waldonso2/wealthfolio-importer-addon) |
 | CAS Importer (India) | jay-tau | active | AGPL-3.0 | SDK 3.6+ | [Repo](https://github.com/jay-tau/wealthfolio-cas-importer) |
 | DeGiro Importer | shuisman | active | MIT | SDK 3.6+ | [Repo](https://github.com/shuisman/degiro-importer) |

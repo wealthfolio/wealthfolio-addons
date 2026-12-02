@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T20:16:36.993Z",
+  "generatedAt": "2026-12-02T10:40:46.075Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -96,6 +96,61 @@
         "detail": "Built against SDK 2.0.0, before the 3.6 sandbox change. It may not work on current Wealthfolio."
       },
       "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "au-investor-toolkit": {
+      "id": "au-investor-toolkit",
+      "runtimeId": "au-investor-toolkit",
+      "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
+      "defaultBranch": "main",
+      "commit": "5539db1f42a0675bbaeae223b76e80d67917c84b",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-02",
+      "manifest": {
+        "name": "Australian Investor Toolkit",
+        "version": "0.2.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Map accounts to taxpayers"
+          },
+          {
+            "category": "activities",
+            "purpose": "Read transactions for CGT and income, and create draft cost base adjustments from your annual tax statements for you to review and post"
+          },
+          {
+            "category": "settings",
+            "purpose": "Read your timezone so transaction dates fall on the right day"
+          },
+          {
+            "category": "files",
+            "purpose": "Save a backup of your tax details, and CSV reports for your tax agent"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Read each holding's 30 June 2027 closing price, which the CGT rules from 1 July 2027 use"
+          },
+          {
+            "category": "events",
+            "purpose": "Recalculate after your portfolio changes"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [
+        "not-tax-advice"
+      ],
       "problems": [],
       "warnings": []
     },
