@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "au-investor-toolkit",
+  "name": "Australian Investor Toolkit",
+  "description": "Australian tax figures from your Wealthfolio transactions: CGT parcels and gains, franking credits and estimated tax return label totals per financial year. A calculation aid, not tax or financial advice.",
+  "author": {
+    "name": "bubbletroubles",
+    "url": "https://github.com/bubbletroubles"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["tax", "cgt", "dividends", "australia"],
+  "commercialModel": "free",
+  "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
+  "supportUrl": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit/issues"
+}
