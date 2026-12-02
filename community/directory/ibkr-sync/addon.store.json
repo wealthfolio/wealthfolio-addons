@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "ibkr-sync",
+  "name": "IBKR Sync",
+  "description": "Sync Interactive Brokers activity through the Flex Query API or CSV statements. Creates one account per IBKR account and currency, resolves tickers by ISIN, splits FX conversions, and skips transactions already imported.",
+  "author": {
+    "name": "Oleksandr Zhukov",
+    "url": "https://github.com/AleksandrZhukov"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "broker",
+    "import",
+    "sync",
+    "activities"
+  ],
+  "commercialModel": "external-service-required",
+  "repository": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync",
+  "supportUrl": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync/issues"
+}

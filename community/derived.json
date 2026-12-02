@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T20:16:36.993Z",
+  "generatedAt": "2026-12-02T15:44:30.832Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -437,6 +437,63 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.12.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "ibkr-sync": {
+      "id": "ibkr-sync",
+      "runtimeId": "ibkr-sync",
+      "repository": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync",
+      "defaultBranch": "main",
+      "commit": "d6d0b997d0871c232e31f00cb9575800a210f39d",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-02",
+      "manifest": {
+        "name": "IBKR Sync",
+        "version": "2.0.1",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Create and reuse one account per currency"
+          },
+          {
+            "category": "activities",
+            "purpose": "Import IBKR transactions and skip ones already imported"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Resolve IBKR symbols and ISINs to market tickers"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Store the IBKR Flex Query token and query settings"
+          },
+          {
+            "category": "events",
+            "purpose": "Fetch new Flex Query data after portfolio updates"
+          },
+          {
+            "category": "network",
+            "purpose": "Download Flex Query statements from IBKR (ndcdyn.interactivebrokers.com only)"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "ndcdyn.interactivebrokers.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
       },
       "notices": [],
       "problems": [],
