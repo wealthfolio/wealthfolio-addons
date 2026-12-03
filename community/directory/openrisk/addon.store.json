@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/addon-store.schema.json",
+  "id": "openrisk",
+  "name": "OpenRisk",
+  "description": "Local portfolio risk analytics with historical VaR, expected shortfall, annualized volatility and asset-level risk contribution.",
+  "author": {
+    "name": "Yuan Chen",
+    "url": "https://github.com/chenyuan99"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "portfolio",
+    "analytics",
+    "allocation"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/chenyuan99/openrisk-wealthfolio"
+}
