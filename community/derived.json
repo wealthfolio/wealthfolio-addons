@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T07:07:58.654Z",
+  "generatedAt": "2026-12-06T18:10:01.553Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -167,12 +167,12 @@
       "runtimeId": "cas-importer",
       "repository": "https://github.com/jay-tau/wealthfolio-cas-importer",
       "defaultBranch": "main",
-      "commit": "5ce5761dcd0025e2669c3f6b0b0e5f6419b77991",
+      "commit": "30b624f09f31b24eaad29b4ed60f8a419554d0d9",
       "license": "AGPL-3.0",
-      "lastPushedAt": "2026-11-24",
+      "lastPushedAt": "2026-12-06",
       "manifest": {
         "name": "CAS Importer (India)",
-        "version": "3.3.1",
+        "version": "3.4.0",
         "sdkVersion": "3.13.0",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
