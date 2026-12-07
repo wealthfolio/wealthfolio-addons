@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "contributions-chart",
+  "name": "Contributions Chart",
+  "description": "Shows historical contributions",
+  "author": {
+    "name": "cartmanez",
+    "url": "https://github.com/cartmanez"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["chart"],
+  "commercialModel": "free",
+  "repository": "https://github.com/cartmanez/wealthfolio-contributions-chart-addon"
+}
