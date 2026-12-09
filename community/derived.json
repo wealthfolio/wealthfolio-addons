@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:44:30.832Z",
+  "generatedAt": "2026-12-09T16:00:48.176Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -447,12 +447,12 @@
       "runtimeId": "ibkr-sync",
       "repository": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync",
       "defaultBranch": "main",
-      "commit": "d6d0b997d0871c232e31f00cb9575800a210f39d",
+      "commit": "e2df02660948c905eafdb7b1e13fb4f6c21a912e",
       "license": "MIT",
-      "lastPushedAt": "2026-12-02",
+      "lastPushedAt": "2026-12-09",
       "manifest": {
         "name": "IBKR Sync",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "sdkVersion": "3.13.0",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
@@ -466,7 +466,7 @@
           },
           {
             "category": "market-data",
-            "purpose": "Resolve IBKR symbols and ISINs to market tickers"
+            "purpose": "Match IBKR ISINs and symbols to market tickers through your Wealthfolio market-data providers"
           },
           {
             "category": "secrets",

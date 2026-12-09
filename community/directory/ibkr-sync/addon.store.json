@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/addon-store.schema.json",
   "id": "ibkr-sync",
   "name": "IBKR Sync",
-  "description": "Sync Interactive Brokers activity through the Flex Query API or CSV statements. Creates one account per IBKR account and currency, resolves tickers by ISIN, splits FX conversions, and skips transactions already imported.",
+  "description": "Sync Interactive Brokers activity through the Flex Query API or CSV statements. Creates one account per IBKR account and currency, matches tickers by ISIN through your Wealthfolio market-data providers, splits FX conversions, and skips transactions already imported.",
   "author": {
     "name": "Oleksandr Zhukov",
     "url": "https://github.com/AleksandrZhukov"
@@ -17,5 +17,19 @@
   ],
   "commercialModel": "external-service-required",
   "repository": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync",
-  "supportUrl": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync/issues"
+  "supportUrl": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync/issues",
+  "privacyUrl": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync#privacy-and-data",
+  "dataHandling": {
+    "leavesDevice": true,
+    "externalServices": [
+      {
+        "name": "Interactive Brokers Flex Web Service, which supplies the statements",
+        "url": "https://www.interactivebrokers.com/campus/ibkr-api-page/flex-web-service/"
+      },
+      {
+        "name": "Your Wealthfolio market-data providers, sent ISINs or names for matching",
+        "url": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync#privacy-and-data"
+      }
+    ]
+  }
 }
