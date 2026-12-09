@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/addon-store.schema.json",
   "id": "wealthsimple-sync",
   "name": "Wealthsimple Sync",
-  "description": "Unofficial. Sync Wealthsimple investing, crypto, Cash and credit card accounts through the Wealthsimple web API. Imports trades, dividends, interest, transfers and card spending, links transfer pairs, skips activities already imported, and syncs in the background.",
+  "description": "Unofficial. Syncs Wealthsimple investing, crypto, Cash and credit card accounts: trades, dividends, interest, transfers and card spending. Sign-in uses your Wealthsimple password, an authenticator code when asked, and a device ID copied from your browser.",
   "author": {
     "name": "Oleksandr Zhukov",
     "url": "https://github.com/AleksandrZhukov"

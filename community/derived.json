@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:13:54.022Z",
+  "generatedAt": "2026-12-09T15:59:58.023Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -1052,12 +1052,12 @@
       "runtimeId": "wealthsimple-sync",
       "repository": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon",
       "defaultBranch": "main",
-      "commit": "65ed7d3e836c2d4f68eb39ed98596b185bdeb1b5",
+      "commit": "67a210b9011b088a080041a9d22d0804b8ea433c",
       "license": "MIT",
-      "lastPushedAt": "2026-12-02",
+      "lastPushedAt": "2026-12-09",
       "manifest": {
         "name": "Wealthsimple Sync",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "sdkVersion": "3.13.0",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
