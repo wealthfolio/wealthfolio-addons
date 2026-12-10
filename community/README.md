@@ -14,13 +14,16 @@ Listing requirements and the publisher attestation are in
 | Asset Amount & Cash Timeline | bryanrvo1511 | pending | MIT | pre-3.6 — rebuild needed | [Repo](https://github.com/bryanrvo/Asset-amount-Cash-Timeline-add-on) |
 | Broker Importer | waldonso2 | active | MIT | SDK 3.6+ | [Repo](https://github.com/waldonso2/wealthfolio-importer-addon) |
 | CAS Importer (India) | jay-tau | active | AGPL-3.0 | SDK 3.6+ | [Repo](https://github.com/jay-tau/wealthfolio-cas-importer) |
+| Contributions Chart | cartmanez | active | MIT | SDK 3.6+ | [Repo](https://github.com/cartmanez/wealthfolio-contributions-chart-addon) |
 | DeGiro Importer | shuisman | active | MIT | SDK 3.6+ | [Repo](https://github.com/shuisman/degiro-importer) |
 | Dividends Importer | kwaich | pending | MIT | SDK 3.6+ | [Repo](https://github.com/kwaich/dividend-tracker) |
 | Wealthfolio Dividend Tracker | ragnarok896209 | pending | none | pre-3.6 — rebuild needed | [Repo](https://github.com/ragnarok-89/Wealthfolio-Dividend-Tracker) |
 | Hindsight | Malte Schababerle | active | MIT | SDK 3.6+ | [Repo](https://github.com/schabimperle/hindsight) |
+| IBKR Sync | Oleksandr Zhukov | active | MIT | SDK 3.6+ | [Repo](https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync) |
 | Lunch Money Addon | elson8012 | pending | MIT | pre-3.6 — rebuild needed | [Repo](https://github.com/elson/lunchmoney-addon) |
 | Monthly Returns | qsnapper | active | MIT | SDK 3.6+ | [Repo](https://github.com/qsnapper/wealthfolio-monthly-returns-addon) |
 | MyInvestor Importer | blastik | active | MIT | SDK 3.6+ | [Repo](https://github.com/blastik/myinvestor-importer-addon) |
+| OpenRisk | Yuan Chen | active | Apache-2.0 | SDK 3.6+ | [Repo](https://github.com/chenyuan99/openrisk-wealthfolio) |
 | Wealthfolio Rebalancer | ibalboteo | pending | none | SDK 3.6+ | [Repo](https://github.com/ibalboteo/wealthfolio-rebalancer) |
 | SimpleFin Sync | Bubbles840 | active | MIT | SDK 3.6+ | [Repo](https://github.com/Bubbles840/wealthfolio-simplefin-addon) |
 | SimpleFIN Sync | Christian Mendieta | active | MIT | SDK 3.6+ | [Repo](https://github.com/christancho/simplefin-wealthfolio-addon) |
@@ -29,6 +32,7 @@ Listing requirements and the publisher attestation are in
 | WealthTax | advenacodex | active | MIT | SDK 3.6+ | [Repo](https://github.com/advenacodex/wealth-tax) |
 | Skatt (Sweden) | AlexanderBabel | active | MIT | SDK 3.6+ | [Repo](https://github.com/AlexanderBabel/wealthfolio-skatt) |
 | Transfer Finder | Mark Rickert | active | MIT | SDK 3.6+ | [Repo](https://github.com/markrickert/wealthfolio-transfer-finder) |
+| Wealthsimple Sync | Oleksandr Zhukov | active | MIT | SDK 3.6+ | [Repo](https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon) |
 
 Licence and runtime are **derived** from each publisher's repository, not
 declared here — see [community/derived.json](derived.json), refreshed with

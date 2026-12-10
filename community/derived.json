@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-12T20:16:36.993Z",
+  "generatedAt": "2026-12-10T00:52:02.559Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -167,18 +167,18 @@
       "runtimeId": "cas-importer",
       "repository": "https://github.com/jay-tau/wealthfolio-cas-importer",
       "defaultBranch": "main",
-      "commit": "37698a10a93737225575d830f71eea8e7cbef722",
+      "commit": "7aa2bf2a642e2d7427eee149e349cb3620f26140",
       "license": "AGPL-3.0",
-      "lastPushedAt": "2026-11-11",
+      "lastPushedAt": "2026-12-09",
       "manifest": {
         "name": "CAS Importer (India)",
-        "version": "2.2.0",
-        "sdkVersion": "3.12.0",
-        "minWealthfolioVersion": "3.12.0",
+        "version": "3.4.1",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
         "permissions": [
           {
             "category": "accounts",
-            "purpose": "Choose the account each PAN's or folio's transactions go to and the bank account their cash comes from and goes to, or the account each folio's, demat account's or PRAN's holdings go to"
+            "purpose": "Choose the account each PAN's or folio's transactions go to and the bank account their cash comes from and goes to, or the account each folio's, demat account's or PRAN's holdings go to. Create the account a statement's holdings or transactions go to, when you choose a proposed new account and save"
           },
           {
             "category": "portfolio",
@@ -190,7 +190,11 @@
           },
           {
             "category": "activities",
-            "purpose": "Check transactions before importing activities, a summary or depository statement's units against accounts that track transactions, and stock splits before carrying holdings into a snapshot. When you choose to use a bank account's deposit or withdrawal for a fund's cash, add the fund's transfer, change the bank's row into a transfer if it isn't one, and link the two; transfers already linked aren't offered"
+            "purpose": "Check transactions before importing activities, a summary or depository statement's units against accounts that track transactions, and stock splits before carrying holdings into a snapshot. When you choose to use a bank account's deposit or withdrawal for a fund's cash, add the fund's transfer, change the bank's row into a transfer if it isn't one, and link the two; transfers already linked aren't offered. Before you choose one, check whether it's split across spending categories, which changing it into a transfer deletes, and once it's linked, remove its spending or income category, as Wealthfolio does"
+          },
+          {
+            "category": "spending",
+            "purpose": "Check whether a bank account is in Spending, before saying what reusing its entry changes"
           },
           {
             "category": "settings",
@@ -198,7 +202,7 @@
           },
           {
             "category": "market-data",
-            "purpose": "Find each asset by the ISIN or name printed on the statement, or by what you type, and check existing assets before using statement prices"
+            "purpose": "Find each asset by the ISIN or name printed on the statement, or by what you type, check existing assets before using statement prices, and check whether AMFI prices are on, to ask you to add them before reading a statement"
           },
           {
             "category": "quotes",
@@ -221,13 +225,62 @@
       },
       "compatibility": {
         "state": "current",
-        "detail": "Built against SDK 3.12.0."
+        "detail": "Built against SDK 3.13.0."
       },
       "notices": [],
       "problems": [],
       "warnings": [
         "declares the secrets permission but not network, so any service it stores credentials for is unreachable"
       ]
+    },
+    "contributions-chart": {
+      "id": "contributions-chart",
+      "runtimeId": "contributions-chart",
+      "repository": "https://github.com/cartmanez/wealthfolio-contributions-chart-addon",
+      "defaultBranch": "main",
+      "commit": "932f9f3beadc95ac9bb213ca15aaa9bcab3ae5ecbd27046954aa07f6f04a66eb",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-08",
+      "manifest": {
+        "name": "Contributions Chart",
+        "version": "0.0.2",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "activities",
+            "purpose": "Read deposit and withdrawal transactions"
+          },
+          {
+            "category": "accounts",
+            "purpose": "Filter contributions by account"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Show historical total value for the selected accounts"
+          },
+          {
+            "category": "settings",
+            "purpose": "Format values in base currency"
+          },
+          {
+            "category": "currency",
+            "purpose": "Convert contribution amounts to base currency using dated exchange rates"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
     },
     "degiro-importer": {
       "id": "degiro-importer",
@@ -442,6 +495,63 @@
       "problems": [],
       "warnings": []
     },
+    "ibkr-sync": {
+      "id": "ibkr-sync",
+      "runtimeId": "ibkr-sync",
+      "repository": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync",
+      "defaultBranch": "main",
+      "commit": "e2df02660948c905eafdb7b1e13fb4f6c21a912e",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-09",
+      "manifest": {
+        "name": "IBKR Sync",
+        "version": "2.0.2",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Create and reuse one account per currency"
+          },
+          {
+            "category": "activities",
+            "purpose": "Import IBKR transactions and skip ones already imported"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Match IBKR ISINs and symbols to market tickers through your Wealthfolio market-data providers"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Store the IBKR Flex Query token and query settings"
+          },
+          {
+            "category": "events",
+            "purpose": "Fetch new Flex Query data after portfolio updates"
+          },
+          {
+            "category": "network",
+            "purpose": "Download Flex Query statements from IBKR (ndcdyn.interactivebrokers.com only)"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "ndcdyn.interactivebrokers.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
     "lunchmoney-addon": {
       "id": "lunchmoney-addon",
       "runtimeId": "lunchmoney-addon",
@@ -603,6 +713,49 @@
         "declares the secrets permission but not network, so any service it stores credentials for is unreachable",
         "manifest id \"myinvestor-importer\" differs from the listing id \"myinvestor-importer-addon\""
       ]
+    },
+    "openrisk": {
+      "id": "openrisk",
+      "runtimeId": "openrisk",
+      "repository": "https://github.com/chenyuan99/openrisk-wealthfolio",
+      "defaultBranch": "main",
+      "commit": "84dd905f151ceb4e96a98b42ee83c8a214048bfd",
+      "license": "Apache-2.0",
+      "lastPushedAt": "2026-12-03",
+      "manifest": {
+        "name": "OpenRisk",
+        "version": "0.1.2",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Select a portfolio account"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read current holdings and valuations"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Read historical prices for local risk calculations"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
+      },
+      "notices": [
+        "not-investment-advice"
+      ],
+      "problems": [],
+      "warnings": []
     },
     "rebalancer": {
       "id": "rebalancer",
@@ -1042,6 +1195,78 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.9.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "wealthsimple-sync": {
+      "id": "wealthsimple-sync",
+      "runtimeId": "wealthsimple-sync",
+      "repository": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon",
+      "defaultBranch": "main",
+      "commit": "67a210b9011b088a080041a9d22d0804b8ea433c",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-09",
+      "manifest": {
+        "name": "Wealthsimple Sync",
+        "version": "1.0.1",
+        "sdkVersion": "3.13.0",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find and create the Wealthfolio accounts that mirror your Wealthsimple accounts"
+          },
+          {
+            "category": "activities",
+            "purpose": "Skip activities already imported, import new ones, fix their times and link transfer legs"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Compare Wealthfolio holdings with Wealthsimple positions after an import"
+          },
+          {
+            "category": "events",
+            "purpose": "Run the positions comparison once Wealthfolio has recalculated holdings"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Store Wealthsimple tokens and let the host attach the bearer token to requests"
+          },
+          {
+            "category": "network",
+            "purpose": "Call the Wealthsimple API (api.production.wealthsimple.com, my.wealthsimple.com only)"
+          },
+          {
+            "category": "spending",
+            "purpose": "Check whether the spending tracker is on and which accounts it tracks"
+          },
+          {
+            "category": "spending-settings",
+            "purpose": "Add newly created Cash and Credit card accounts to the spending tracker when it is enabled"
+          },
+          {
+            "category": "ui",
+            "purpose": "Add the Wealthsimple sidebar item and page"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "api.production.wealthsimple.com"
+          },
+          {
+            "host": "my.wealthsimple.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.0."
       },
       "notices": [],
       "problems": [],
