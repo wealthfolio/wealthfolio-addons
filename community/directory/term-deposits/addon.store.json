@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "term-deposits",
+  "name": "Fructus Cash & Deposits",
+  "description": "Track fixed-term deposits: interest calculated by each product's rules, top-ups and withdrawals, maturities and renewals, when your cash is free, and what breaking a term early costs. No bank connection.",
+  "author": {
+    "name": "nhannb",
+    "url": "https://github.com/nhannb"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["deposits", "savings", "interest", "cash"],
+  "commercialModel": "free",
+  "repository": "https://github.com/nhannb/wealthfolio-fructus-addon",
+  "supportUrl": "https://github.com/nhannb/wealthfolio-fructus-addon/issues"
+}
