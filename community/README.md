@@ -23,6 +23,7 @@ Listing requirements and the publisher attestation are in
 | Lunch Money Addon | elson8012 | pending | MIT | pre-3.6 — rebuild needed | [Repo](https://github.com/elson/lunchmoney-addon) |
 | Monthly Returns | qsnapper | active | MIT | SDK 3.6+ | [Repo](https://github.com/qsnapper/wealthfolio-monthly-returns-addon) |
 | MyInvestor Importer | blastik | active | MIT | SDK 3.6+ | [Repo](https://github.com/blastik/myinvestor-importer-addon) |
+| Polish Treasury Bonds | Szymon Kaczmarek | active | Apache-2.0 | SDK 3.6+ | [Repo](https://github.com/xEska1337/Polish-treasury-bonds-tracking-addon) |
 | OpenRisk | Yuan Chen | active | Apache-2.0 | SDK 3.6+ | [Repo](https://github.com/chenyuan99/openrisk-wealthfolio) |
 | Wealthfolio Rebalancer | ibalboteo | pending | none | SDK 3.6+ | [Repo](https://github.com/ibalboteo/wealthfolio-rebalancer) |
 | SimpleFin Sync | Bubbles840 | active | MIT | SDK 3.6+ | [Repo](https://github.com/Bubbles840/wealthfolio-simplefin-addon) |
