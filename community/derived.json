@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-14T21:43:52.323Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -713,6 +713,64 @@
         "declares the secrets permission but not network, so any service it stores credentials for is unreachable",
         "manifest id \"myinvestor-importer\" differs from the listing id \"myinvestor-importer-addon\""
       ]
+    },
+    "obligacje-polske": {
+      "id": "obligacje-polske",
+      "runtimeId": "obligacje-polske",
+      "repository": "https://github.com/xEska1337/Polish-treasury-bonds-tracking-addon",
+      "defaultBranch": "main",
+      "commit": "d76f027ea071483fe78c1e27ccaa8297238bea9c",
+      "license": "Apache-2.0",
+      "lastPushedAt": "2026-12-14",
+      "manifest": {
+        "name": "Polish Treasury Bonds",
+        "version": "1.0.12",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Read accounts to find bond positions"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read bond positions and recalculate the portfolio after writing valuations"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Write the computed bond value as a manual quote"
+          },
+          {
+            "category": "network",
+            "purpose": "Fetch the current bond offer, IZ indexation factors and Catalyst quotes"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "www.obligacjeskarbowe.pl"
+          },
+          {
+            "host": "www.gov.pl"
+          },
+          {
+            "host": "gpwcatalyst.pl"
+          },
+          {
+            "host": "raw.githubusercontent.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
     },
     "openrisk": {
       "id": "openrisk",

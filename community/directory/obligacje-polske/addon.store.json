@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "obligacje-polske",
+  "name": "Polish Treasury Bonds",
+  "description": "Tracks Polish retail and wholesale treasury bonds in Wealthfolio: current interest rates, accrued interest, inflation indexation, portfolio valuation and daily price history.",
+  "author": {
+    "name": "Szymon Kaczmarek",
+    "url": "https://github.com/xEska1337"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["bonds", "portfolio", "analytics"],
+  "commercialModel": "free",
+  "repository": "https://github.com/xEska1337/Polish-treasury-bonds-tracking-addon",
+  "supportUrl": "https://github.com/xEska1337/Polish-treasury-bonds-tracking-addon/issues"
+}
