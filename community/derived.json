@@ -167,12 +167,12 @@
       "runtimeId": "cas-importer",
       "repository": "https://github.com/jay-tau/wealthfolio-cas-importer",
       "defaultBranch": "main",
-      "commit": "7aa2bf2a642e2d7427eee149e349cb3620f26140",
+      "commit": "e9ae3cc206aec8a8ce429b2608263f2413a92ce7",
       "license": "AGPL-3.0",
-      "lastPushedAt": "2026-12-09",
+      "lastPushedAt": "2026-12-11",
       "manifest": {
         "name": "CAS Importer (India)",
-        "version": "3.4.1",
+        "version": "3.5.0",
         "sdkVersion": "3.13.0",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
