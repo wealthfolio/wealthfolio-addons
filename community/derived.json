@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-15T09:38:31.194Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -754,6 +754,59 @@
       "notices": [
         "not-investment-advice"
       ],
+      "problems": [],
+      "warnings": []
+    },
+    "polish-treasury-bonds": {
+      "id": "polish-treasury-bonds",
+      "runtimeId": "polish-treasury-bonds",
+      "repository": "https://github.com/dsyncerek/wealthfolio-polish-treasury-bonds",
+      "defaultBranch": "main",
+      "commit": "d6ce1dba2b636960196bfa01eddf6afa613122e5",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-15",
+      "manifest": {
+        "name": "Obligacje skarbowe",
+        "version": "1.0.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find the accounts that hold treasury bonds"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read bond positions and their purchase dates (lots)"
+          },
+          {
+            "category": "assets",
+            "purpose": "Check whether an unrecognised asset is a bond"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Read stored manual prices and write the daily bond value as a manual quote"
+          },
+          {
+            "category": "network",
+            "purpose": "Download the monthly CPI (inflation) file from stat.gov.pl (GUS)"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "stat.gov.pl"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [],
       "problems": [],
       "warnings": []
     },
