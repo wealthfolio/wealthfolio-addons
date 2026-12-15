@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "polish-treasury-bonds",
+  "name": "Obligacje skarbowe (Polish Treasury Bonds)",
+  "description": "Daily prices of Polish retail treasury bonds (EDO, COI, ROS, ROD, TOS) with accrued interest, calculated from the issue terms and GUS inflation and saved as manual quotes.",
+  "author": {
+    "name": "dsyncerek",
+    "url": "https://github.com/dsyncerek"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["bonds", "poland", "prices", "holdings"],
+  "commercialModel": "free",
+  "repository": "https://github.com/dsyncerek/wealthfolio-polish-treasury-bonds"
+}
