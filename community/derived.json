@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-15T11:36:40.052Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -277,6 +277,55 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.13.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "cs2-steam-prices": {
+      "id": "cs2-steam-prices",
+      "runtimeId": "cs2-steam-prices",
+      "repository": "https://github.com/dsyncerek/wealthfolio-cs2-steam-prices",
+      "defaultBranch": "main",
+      "commit": "99e7d1062c80e133cae94be5bd67aaf1ad46e872",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-15",
+      "manifest": {
+        "name": "CS2 Steam Prices",
+        "version": "1.0.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find accounts named Steam or CS2"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read the items held on those accounts"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Show the latest manual price and save today's Steam price as a manual quote"
+          },
+          {
+            "category": "network",
+            "purpose": "Read today's prices from the Steam Community Market"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "steamcommunity.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
       },
       "notices": [],
       "problems": [],
