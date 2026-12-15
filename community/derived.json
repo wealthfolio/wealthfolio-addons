@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-15T19:08:13.730Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -41,6 +41,59 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.7.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "alphai-news": {
+      "id": "alphai-news",
+      "runtimeId": "alphai-news",
+      "repository": "https://github.com/makeev/alphai-wealthfolio",
+      "defaultBranch": "main",
+      "commit": "bc4295b68a110a549144d679094282228dccd2f7",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-15",
+      "manifest": {
+        "name": "AlphAI News",
+        "version": "0.1.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "List your accounts so the add-on can read the holdings of each"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read the tickers of your holdings to ask AlphAI for news about them"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Keep your AlphAI API key in Wealthfolio's encrypted store; the add-on never reads it back"
+          },
+          {
+            "category": "network",
+            "purpose": "Fetch news for your tickers from api.alphai.io"
+          },
+          {
+            "category": "ui",
+            "purpose": "Add the AlphAI News page"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "api.alphai.io"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
       },
       "notices": [],
       "problems": [],
