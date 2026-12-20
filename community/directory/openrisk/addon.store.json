@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "openrisk",
+  "name": "OpenRisk",
+  "description": "Local portfolio risk analytics for long-only securities held in your base currency, including historical VaR, expected shortfall, annualized volatility and asset-level risk contribution. Cash and foreign-currency holdings are currently unsupported.",
+  "author": {
+    "name": "Yuan Chen",
+    "url": "https://github.com/chenyuan99"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "portfolio",
+    "analytics",
+    "allocation"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/chenyuan99/openrisk-wealthfolio"
+}
