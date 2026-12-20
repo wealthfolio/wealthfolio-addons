@@ -9,7 +9,15 @@
   },
   "trust": "community",
   "status": "active",
-  "tags": ["tax", "cgt", "dividends", "australia"],
+  "tags": [
+    "portfolio",
+    "performance",
+    "analytics",
+    "dividends",
+    "cgt",
+    "tax",
+    "australia"
+  ],
   "commercialModel": "free",
   "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
   "supportUrl": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit/issues"
