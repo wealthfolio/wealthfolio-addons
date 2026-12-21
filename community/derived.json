@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:59:17.337Z",
+  "generatedAt": "2026-12-21T10:42:03.619Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -104,12 +104,12 @@
       "runtimeId": "au-investor-toolkit",
       "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
       "defaultBranch": "main",
-      "commit": "f0ba10f907ea1561ac251e96d1d357a78064e44e",
+      "commit": "f746a64acc03375fbd9d76ab3977523725d24d1f",
       "license": "MIT",
       "lastPushedAt": "2026-12-21",
       "manifest": {
         "name": "Australian Investor Toolkit",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "sdkVersion": "3.13.1",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
