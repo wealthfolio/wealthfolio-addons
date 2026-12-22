@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "revolut-importer",
+  "name": "Revolut Importer",
+  "description": "Import Revolut investment CSV statements into Wealthfolio with explicit ticker review, mappings and settings management, duplicate-safe full-history re-imports, and row-level reconciliation.",
+  "author": {
+    "name": "Jacco Broere",
+    "url": "https://github.com/jaccobroere"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["import", "csv", "activities", "revolut"],
+  "commercialModel": "free",
+  "repository": "https://github.com/jaccobroere/wealthfolio-revolut-importer",
+  "supportUrl": "https://github.com/jaccobroere/wealthfolio-revolut-importer/issues",
+  "privacyUrl": "https://github.com/jaccobroere/wealthfolio-revolut-importer/blob/main/docs/PRIVACY.md"
+}
