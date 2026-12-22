@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-22T14:44:22.229Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -322,6 +322,49 @@
       "notices": [],
       "problems": [],
       "warnings": []
+    },
+    "degiro-importer-maintained": {
+      "id": "degiro-importer-maintained",
+      "runtimeId": "degiro-importer",
+      "repository": "https://github.com/jaccobroere/wealthfolio-degiro-importer",
+      "defaultBranch": "main",
+      "commit": "9197bc7bbaeab9cfdd5302c1d73fd65bc512f812",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-22",
+      "manifest": {
+        "name": "DEGIRO Importer",
+        "version": "1.8.0",
+        "sdkVersion": "3.12.0",
+        "minWealthfolioVersion": "3.12.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Read accounts so the user can select the import destination"
+          },
+          {
+            "category": "activities",
+            "purpose": "Validate and import DEGIRO activities, detect prior imports, create securities Wealthfolio does not know yet, and persist ISIN-to-symbol mappings"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Resolve ISINs to exchange instruments during the explicit symbol mapping step"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.12.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": [
+        "manifest id \"degiro-importer\" differs from the listing id \"degiro-importer-maintained\""
+      ]
     },
     "dividend-tracker": {
       "id": "dividend-tracker",
