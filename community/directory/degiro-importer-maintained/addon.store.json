@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "degiro-importer-maintained",
+  "name": "DEGIRO Importer (maintained port)",
+  "description": "Maintained port of shuisman's DEGIRO account-statement importer for Wealthfolio. Supports buys, sells, dividends, taxes, fees, FX conversions, duplicate-safe full-history re-imports, and mappings and settings management.",
+  "author": {
+    "name": "Jacco Broere",
+    "url": "https://github.com/jaccobroere"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["import", "csv", "activities", "degiro"],
+  "commercialModel": "free",
+  "repository": "https://github.com/jaccobroere/wealthfolio-degiro-importer",
+  "supportUrl": "https://github.com/jaccobroere/wealthfolio-degiro-importer/issues",
+  "privacyUrl": "https://github.com/jaccobroere/wealthfolio-degiro-importer/blob/main/docs/PRIVACY.md"
+}
