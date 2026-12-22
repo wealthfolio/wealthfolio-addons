@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-22T14:43:44.438Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -808,6 +808,47 @@
       "problems": [
         "repository has no detectable licence, so users have no right to use the addon"
       ],
+      "warnings": []
+    },
+    "revolut-importer": {
+      "id": "revolut-importer",
+      "runtimeId": "revolut-importer",
+      "repository": "https://github.com/jaccobroere/wealthfolio-revolut-importer",
+      "defaultBranch": "main",
+      "commit": "3179c8b48b25947237f14fa74c269122f5b10482",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-22",
+      "manifest": {
+        "name": "Revolut Importer",
+        "version": "0.8.0",
+        "sdkVersion": "3.12.0",
+        "minWealthfolioVersion": "3.12.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Read accounts so the user can select the import destination"
+          },
+          {
+            "category": "activities",
+            "purpose": "Validate and import Revolut activities, detect prior imports, and persist ticker-to-instrument mappings; create securities Wealthfolio does not know yet"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Resolve source tickers to exchange instruments during the explicit symbol mapping step"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.12.0."
+      },
+      "notices": [],
+      "problems": [],
       "warnings": []
     },
     "simplefin-sync": {
