@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-25T22:04:31.043Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -96,6 +96,65 @@
         "detail": "Built against SDK 2.0.0, before the 3.6 sandbox change. It may not work on current Wealthfolio."
       },
       "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "au-investor-toolkit": {
+      "id": "au-investor-toolkit",
+      "runtimeId": "au-investor-toolkit",
+      "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
+      "defaultBranch": "main",
+      "commit": "c1bf8dcb1e294d3f41dfd043ce0f72bc5be76606",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-25",
+      "manifest": {
+        "name": "Australian Investor Toolkit",
+        "version": "1.4.1",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Map accounts to taxpayers"
+          },
+          {
+            "category": "activities",
+            "purpose": "Read transactions for CGT and income, and add cost base adjustments from your annual tax statements after you confirm them: as drafts to approve in Wealthfolio, or posted immediately if you choose that in Settings"
+          },
+          {
+            "category": "settings",
+            "purpose": "Read your timezone so transaction dates fall on the right day"
+          },
+          {
+            "category": "files",
+            "purpose": "Save a backup of what you've entered, and CSV reports"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Read price history for the reports and for 30 June 2027 values, which the CGT rules from 1 July 2027 use, and exchange rate history"
+          },
+          {
+            "category": "currency",
+            "purpose": "Convert purchases, sales and prices in a foreign currency to Australian dollars"
+          },
+          {
+            "category": "events",
+            "purpose": "Recalculate after your portfolio changes"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [
+        "not-tax-advice"
+      ],
       "problems": [],
       "warnings": []
     },
