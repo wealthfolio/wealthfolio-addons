@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-27T15:21:29.628Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -422,6 +422,47 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-card-benefits": {
+      "id": "family-toolkit-card-benefits",
+      "runtimeId": "family-toolkit-card-benefits",
+      "repository": "https://github.com/jarehart/wealthfolio-card-benefits",
+      "defaultBranch": "main",
+      "commit": "4d2efa6e7781b9ac16a6d5d1a1625393631daacb",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Credit Card Benefits Tracker",
+        "version": "0.8.3",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Choose a credit-card account in the active profile."
+          },
+          {
+            "category": "spending",
+            "purpose": "Choose Spending categories for card earning rules and check which cards are enrolled."
+          },
+          {
+            "category": "activities",
+            "purpose": "Find posted statement credits for a selected card and date range."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
       },
       "notices": [],
       "problems": [],
