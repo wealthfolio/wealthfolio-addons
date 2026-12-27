@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:21:29.558Z",
+  "generatedAt": "2026-12-27T15:47:21.076Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -432,12 +432,12 @@
       "runtimeId": "family-toolkit-private-investments",
       "repository": "https://github.com/jarehart/wealthfolio-private-equity-tracker",
       "defaultBranch": "main",
-      "commit": "82f3aab29dd1740fbea9576262f38bfffc1df001",
+      "commit": "abb2b357b8edd2e6b179203d6411d8f6ad4a73cd",
       "license": "MIT",
       "lastPushedAt": "2026-12-27",
       "manifest": {
         "name": "Private Investments Tracker",
-        "version": "0.1.2",
+        "version": "0.1.0",
         "sdkVersion": "3.14.1",
         "minWealthfolioVersion": "3.14.1",
         "permissions": [
