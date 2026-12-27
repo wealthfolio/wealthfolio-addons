@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-27T15:21:29.558Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -422,6 +422,39 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-private-investments": {
+      "id": "family-toolkit-private-investments",
+      "runtimeId": "family-toolkit-private-investments",
+      "repository": "https://github.com/jarehart/wealthfolio-private-equity-tracker",
+      "defaultBranch": "main",
+      "commit": "82f3aab29dd1740fbea9576262f38bfffc1df001",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Private Investments Tracker",
+        "version": "0.1.2",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "alternative-assets",
+            "purpose": "Link existing alternative assets in the active profile."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
       },
       "notices": [],
       "problems": [],
