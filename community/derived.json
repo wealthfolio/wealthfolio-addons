@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:21:29.628Z",
+  "generatedAt": "2026-12-27T15:47:15.942Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -432,12 +432,12 @@
       "runtimeId": "family-toolkit-card-benefits",
       "repository": "https://github.com/jarehart/wealthfolio-card-benefits",
       "defaultBranch": "main",
-      "commit": "4d2efa6e7781b9ac16a6d5d1a1625393631daacb",
+      "commit": "9f9ade4360302ad694a95a5475a9a3179db8c37c",
       "license": "MIT",
       "lastPushedAt": "2026-12-27",
       "manifest": {
         "name": "Credit Card Benefits Tracker",
-        "version": "0.8.3",
+        "version": "0.1.0",
         "sdkVersion": "3.14.1",
         "minWealthfolioVersion": "3.14.1",
         "permissions": [
