@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-27T15:21:29.593Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -422,6 +422,39 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-education-529": {
+      "id": "family-toolkit-education-529",
+      "runtimeId": "family-toolkit-education-529",
+      "repository": "https://github.com/jarehart/wealthfolio-529-tracker",
+      "defaultBranch": "main",
+      "commit": "06f230881bfbe722e71efd9291ec5fa010b04c10",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "529 Education Tracker",
+        "version": "0.3.2",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Associate a plan statement with an existing investment account in the active profile."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
       },
       "notices": [],
       "problems": [],
