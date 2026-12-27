@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:21:29.604Z",
+  "generatedAt": "2026-12-27T15:47:21.077Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -432,12 +432,12 @@
       "runtimeId": "family-toolkit-gift-cards",
       "repository": "https://github.com/jarehart/wealthfolio-gift-cards",
       "defaultBranch": "main",
-      "commit": "49c948a8a1769d0e64868c4fe1654002319d041c",
+      "commit": "91b80a9a4d0bca42cd38e316f97f7b0b502e83e4",
       "license": "MIT",
       "lastPushedAt": "2026-12-27",
       "manifest": {
         "name": "Gift Cards",
-        "version": "0.3.2",
+        "version": "0.1.0",
         "sdkVersion": "3.14.1",
         "minWealthfolioVersion": "3.14.1",
         "permissions": []
