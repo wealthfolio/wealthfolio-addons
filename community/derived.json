@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:02.559Z",
+  "generatedAt": "2026-12-27T15:21:29.604Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -422,6 +422,34 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-gift-cards": {
+      "id": "family-toolkit-gift-cards",
+      "runtimeId": "family-toolkit-gift-cards",
+      "repository": "https://github.com/jarehart/wealthfolio-gift-cards",
+      "defaultBranch": "main",
+      "commit": "49c948a8a1769d0e64868c4fe1654002319d041c",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Gift Cards",
+        "version": "0.3.2",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": []
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
       },
       "notices": [],
       "problems": [],
