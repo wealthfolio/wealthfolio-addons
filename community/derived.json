@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:21:29.593Z",
+  "generatedAt": "2026-12-27T15:47:15.949Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -432,12 +432,12 @@
       "runtimeId": "family-toolkit-education-529",
       "repository": "https://github.com/jarehart/wealthfolio-529-tracker",
       "defaultBranch": "main",
-      "commit": "06f230881bfbe722e71efd9291ec5fa010b04c10",
+      "commit": "83dd8e8f7e3a54f3b009c8f9a6d2321d8c597611",
       "license": "MIT",
       "lastPushedAt": "2026-12-27",
       "manifest": {
         "name": "529 Education Tracker",
-        "version": "0.3.2",
+        "version": "0.1.0",
         "sdkVersion": "3.14.1",
         "minWealthfolioVersion": "3.14.1",
         "permissions": [
