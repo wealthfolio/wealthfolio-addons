@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "family-toolkit-private-investments",
+  "name": "Private Investments Tracker",
+  "description": "Track private investment rounds, cost basis, proceeds, and dated valuation estimates alongside existing assets.",
+  "author": {
+    "name": "Jonathan Arehart",
+    "url": "https://jarehart.com/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "private-equity",
+    "portfolio",
+    "valuation"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/jarehart/wealthfolio-private-equity-tracker",
+  "supportUrl": "https://github.com/jarehart/wealthfolio-private-equity-tracker/issues"
+}
