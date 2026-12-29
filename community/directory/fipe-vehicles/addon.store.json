@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "fipe-vehicles",
+  "name": "Veículos FIPE",
+  "description": "Monthly valuation of vehicles by the Brazilian FIPE table, recorded in the native quote history of each alternative asset.",
+  "author": {
+    "name": "Danilo",
+    "url": "https://github.com/danilopopeye"
+  },
+  "trust": "community",
+  "status": "pending",
+  "tags": ["alternative-assets", "vehicles", "valuation", "brazil"],
+  "commercialModel": "free",
+  "repository": "https://github.com/danilopopeye/wealthfolio-fipe"
+}
