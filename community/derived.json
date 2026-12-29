@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-29T22:32:01.115Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -279,12 +279,12 @@
       "runtimeId": "canadian-acb-addon",
       "repository": "https://github.com/dnswus/wealthfolio-canadian-acb",
       "defaultBranch": "main",
-      "commit": "32b3ddb667e2ebe0ec614f8eb46a31ae3e8d78a9",
+      "commit": "0d91a7b207a68428991a853e598ebc153b9fd1a0",
       "license": "MIT",
       "lastPushedAt": "2026-12-29",
       "manifest": {
         "name": "Canadian ACB",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "sdkVersion": "3.14.1",
         "minWealthfolioVersion": "3.14.0",
         "permissions": [
@@ -295,6 +295,10 @@
           {
             "category": "activities",
             "purpose": "Read transactions to calculate adjusted cost base. Nothing is changed"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read current prices, to show what a sale today would mean"
           },
           {
             "category": "currency",
