@@ -274,6 +274,65 @@
         "declares the secrets permission but not network, so any service it stores credentials for is unreachable"
       ]
     },
+    "canadian-acb-addon": {
+      "id": "canadian-acb-addon",
+      "runtimeId": "canadian-acb-addon",
+      "repository": "https://github.com/dnswus/wealthfolio-canadian-acb",
+      "defaultBranch": "main",
+      "commit": "32b3ddb667e2ebe0ec614f8eb46a31ae3e8d78a9",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-29",
+      "manifest": {
+        "name": "Canadian ACB",
+        "version": "0.1.0",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "List your accounts so you can say who owns each one and whether it is taxable"
+          },
+          {
+            "category": "activities",
+            "purpose": "Read transactions to calculate adjusted cost base. Nothing is changed"
+          },
+          {
+            "category": "currency",
+            "purpose": "Fallback exchange rates when the Bank of Canada has none"
+          },
+          {
+            "category": "settings",
+            "purpose": "Read your time zone, which decides the day a transaction falls on"
+          },
+          {
+            "category": "files",
+            "purpose": "Save the CSV files you ask for"
+          },
+          {
+            "category": "network",
+            "purpose": "Download public exchange rates from the Bank of Canada. Only a currency code and dates are sent"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "www.bankofcanada.ca"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
+      },
+      "notices": [
+        "not-tax-advice"
+      ],
+      "problems": [],
+      "warnings": []
+    },
     "cas-importer": {
       "id": "cas-importer",
       "runtimeId": "cas-importer",
