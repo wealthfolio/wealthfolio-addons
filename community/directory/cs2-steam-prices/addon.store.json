@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "cs2-steam-prices",
+  "name": "CS2 Steam Prices",
+  "description": "Today's Steam Community Market prices of CS2 items (cases, stickers, skins), fetched on demand and saved as manual quotes in the asset's currency.",
+  "author": {
+    "name": "dsyncerek",
+    "url": "https://github.com/dsyncerek"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["steam", "cs2", "collectibles", "prices"],
+  "commercialModel": "free",
+  "repository": "https://github.com/dsyncerek/wealthfolio-cs2-steam-prices"
+}
