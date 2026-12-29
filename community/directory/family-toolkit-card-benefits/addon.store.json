@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "family-toolkit-card-benefits",
+  "name": "Credit Card Benefits Tracker",
+  "description": "Track statement credits, annual fees, points, and perks with spending-based reward estimates.",
+  "author": {
+    "name": "Jonathan Arehart",
+    "url": "https://jarehart.com/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "credit-cards",
+    "rewards",
+    "spending"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/jarehart/wealthfolio-card-benefits",
+  "supportUrl": "https://github.com/jarehart/wealthfolio-card-benefits/issues"
+}
