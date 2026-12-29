@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "au-investor-toolkit",
+  "name": "Australian Investor Toolkit",
+  "description": "A toolkit for Australian investors, built on your Wealthfolio transactions: parcels and cost bases, capital gains, dividends, franking credits, ETF statements and reports. What you enter is saved in Wealthfolio, and included in its backups and optional device sync. Not tax or financial advice.",
+  "author": {
+    "name": "bubbletroubles",
+    "url": "https://github.com/bubbletroubles"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "portfolio",
+    "performance",
+    "analytics",
+    "dividends",
+    "cgt",
+    "tax",
+    "australia"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit",
+  "supportUrl": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit/issues"
+}

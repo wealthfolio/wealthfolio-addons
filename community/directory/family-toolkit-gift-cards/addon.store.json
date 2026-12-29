@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "family-toolkit-gift-cards",
+  "name": "Gift Cards",
+  "description": "Track gift card balances, spending, reloads, and expiration dates in a merchant-grouped wallet.",
+  "author": {
+    "name": "Jonathan Arehart",
+    "url": "https://jarehart.com/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "gift-cards",
+    "spending",
+    "wallet"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/jarehart/wealthfolio-gift-cards",
+  "supportUrl": "https://github.com/jarehart/wealthfolio-gift-cards/issues"
+}
