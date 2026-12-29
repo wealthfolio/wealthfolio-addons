@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:53:13.206Z",
+  "generatedAt": "2026-12-29T19:12:11.665Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -41,6 +41,59 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.7.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "alphai-news": {
+      "id": "alphai-news",
+      "runtimeId": "alphai-news",
+      "repository": "https://github.com/makeev/alphai-wealthfolio",
+      "defaultBranch": "main",
+      "commit": "bc4295b68a110a549144d679094282228dccd2f7",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-15",
+      "manifest": {
+        "name": "AlphAI News",
+        "version": "0.1.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "List your accounts so the add-on can read the holdings of each"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read the tickers of your holdings to ask AlphAI for news about them"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Keep your AlphAI API key in Wealthfolio's encrypted store; the add-on never reads it back"
+          },
+          {
+            "category": "network",
+            "purpose": "Fetch news for your tickers from api.alphai.io"
+          },
+          {
+            "category": "ui",
+            "purpose": "Add the AlphAI News page"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "api.alphai.io"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
       },
       "notices": [],
       "problems": [],
@@ -106,7 +159,7 @@
       "defaultBranch": "main",
       "commit": "1fbf2602b62f50066b89614856481e950c8b3630",
       "license": "MIT",
-      "lastPushedAt": "2026-12-27",
+      "lastPushedAt": "2026-12-29",
       "manifest": {
         "name": "Australian Investor Toolkit",
         "version": "1.7.1",
@@ -341,6 +394,55 @@
       "problems": [],
       "warnings": []
     },
+    "cs2-steam-prices": {
+      "id": "cs2-steam-prices",
+      "runtimeId": "cs2-steam-prices",
+      "repository": "https://github.com/dsyncerek/wealthfolio-cs2-steam-prices",
+      "defaultBranch": "main",
+      "commit": "dd8352ae33b416e44e84eb8b8c0f231fedd1adc5",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-16",
+      "manifest": {
+        "name": "CS2 Steam Prices",
+        "version": "1.2.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find accounts named Steam or CS2"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read the items held on those accounts"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Show the latest manual price and save today's Steam price as a manual quote"
+          },
+          {
+            "category": "network",
+            "purpose": "Read today's prices from the Steam Community Market"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "steamcommunity.com"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
     "degiro-importer": {
       "id": "degiro-importer",
       "runtimeId": "degiro-importer",
@@ -481,6 +583,186 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-card-benefits": {
+      "id": "family-toolkit-card-benefits",
+      "runtimeId": "family-toolkit-card-benefits",
+      "repository": "https://github.com/jarehart/wealthfolio-card-benefits",
+      "defaultBranch": "main",
+      "commit": "9f9ade4360302ad694a95a5475a9a3179db8c37c",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Credit Card Benefits Tracker",
+        "version": "0.1.0",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Choose a credit-card account in the active profile."
+          },
+          {
+            "category": "spending",
+            "purpose": "Choose Spending categories for card earning rules and check which cards are enrolled."
+          },
+          {
+            "category": "activities",
+            "purpose": "Find posted statement credits for a selected card and date range."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-education-529": {
+      "id": "family-toolkit-education-529",
+      "runtimeId": "family-toolkit-education-529",
+      "repository": "https://github.com/jarehart/wealthfolio-529-tracker",
+      "defaultBranch": "main",
+      "commit": "83dd8e8f7e3a54f3b009c8f9a6d2321d8c597611",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "529 Education Tracker",
+        "version": "0.1.0",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Associate a plan statement with an existing investment account in the active profile."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-gift-cards": {
+      "id": "family-toolkit-gift-cards",
+      "runtimeId": "family-toolkit-gift-cards",
+      "repository": "https://github.com/jarehart/wealthfolio-gift-cards",
+      "defaultBranch": "main",
+      "commit": "91b80a9a4d0bca42cd38e316f97f7b0b502e83e4",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Gift Cards",
+        "version": "0.1.0",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": []
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "family-toolkit-private-investments": {
+      "id": "family-toolkit-private-investments",
+      "runtimeId": "family-toolkit-private-investments",
+      "repository": "https://github.com/jarehart/wealthfolio-private-equity-tracker",
+      "defaultBranch": "main",
+      "commit": "abb2b357b8edd2e6b179203d6411d8f6ad4a73cd",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-27",
+      "manifest": {
+        "name": "Private Investments Tracker",
+        "version": "0.1.0",
+        "sdkVersion": "3.14.1",
+        "minWealthfolioVersion": "3.14.1",
+        "permissions": [
+          {
+            "category": "alternative-assets",
+            "purpose": "Link existing alternative assets in the active profile."
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.1."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "fipe-vehicles": {
+      "id": "fipe-vehicles",
+      "runtimeId": "fipe-vehicles",
+      "repository": "https://github.com/danilopopeye/wealthfolio-fipe",
+      "defaultBranch": "main",
+      "commit": "c35c0268c56b8bceb9b2bc263fa2571ab4b674c8",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-24",
+      "manifest": {
+        "name": "Veículos FIPE",
+        "version": "0.3.1",
+        "sdkVersion": "3.14.0",
+        "minWealthfolioVersion": "3.14.0",
+        "permissions": [
+          {
+            "category": "alternative-assets",
+            "purpose": "Listar os veículos cadastrados como ativos alternativos"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Ler as avaliações já registradas e gravar a avaliação mensal FIPE"
+          },
+          {
+            "category": "network",
+            "purpose": "Consultar preços da Tabela FIPE em fipe.parallelum.com.br"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "fipe.parallelum.com.br"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.14.0."
       },
       "notices": [],
       "problems": [],
@@ -867,6 +1149,47 @@
       "problems": [
         "repository has no detectable licence, so users have no right to use the addon"
       ],
+      "warnings": []
+    },
+    "revolut-importer": {
+      "id": "revolut-importer",
+      "runtimeId": "revolut-importer",
+      "repository": "https://github.com/jaccobroere/wealthfolio-revolut-importer",
+      "defaultBranch": "main",
+      "commit": "675584aaa1507e201c5e70a5ac338139bed88cd6",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-22",
+      "manifest": {
+        "name": "Revolut Importer",
+        "version": "0.8.0",
+        "sdkVersion": "3.12.0",
+        "minWealthfolioVersion": "3.12.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Read accounts so the user can select the import destination"
+          },
+          {
+            "category": "activities",
+            "purpose": "Validate and import Revolut activities, detect prior imports, and persist ticker-to-instrument mappings; create securities Wealthfolio does not know yet"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Resolve source tickers to exchange instruments during the explicit symbol mapping step"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.12.0."
+      },
+      "notices": [],
+      "problems": [],
       "warnings": []
     },
     "simplefin-sync": {

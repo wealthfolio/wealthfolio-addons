@@ -21,7 +21,11 @@ Listing requirements and the publisher attestation are in
 | DeGiro Importer | shuisman | active | MIT | SDK 3.6+ | [Repo](https://github.com/shuisman/degiro-importer) |
 | Dividends Importer | kwaich | pending | MIT | SDK 3.6+ | [Repo](https://github.com/kwaich/dividend-tracker) |
 | Wealthfolio Dividend Tracker | ragnarok896209 | pending | none | pre-3.6 — rebuild needed | [Repo](https://github.com/ragnarok-89/Wealthfolio-Dividend-Tracker) |
-| Veículos FIPE | Danilo | pending | none | unknown | [Repo](https://github.com/danilopopeye/wealthfolio-fipe) |
+| Credit Card Benefits Tracker | Jonathan Arehart | active | MIT | SDK 3.6+ | [Repo](https://github.com/jarehart/wealthfolio-card-benefits) |
+| 529 Education Tracker | Jonathan Arehart | active | MIT | SDK 3.6+ | [Repo](https://github.com/jarehart/wealthfolio-529-tracker) |
+| Gift Cards | Jonathan Arehart | active | MIT | SDK 3.6+ | [Repo](https://github.com/jarehart/wealthfolio-gift-cards) |
+| Private Investments Tracker | Jonathan Arehart | active | MIT | SDK 3.6+ | [Repo](https://github.com/jarehart/wealthfolio-private-equity-tracker) |
+| Veículos FIPE | Danilo | active | MIT | SDK 3.6+ | [Repo](https://github.com/danilopopeye/wealthfolio-fipe) |
 | Hindsight | Malte Schababerle | active | MIT | SDK 3.6+ | [Repo](https://github.com/schabimperle/hindsight) |
 | IBKR Sync | Oleksandr Zhukov | active | MIT | SDK 3.6+ | [Repo](https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync) |
 | Lunch Money Addon | elson8012 | pending | MIT | pre-3.6 — rebuild needed | [Repo](https://github.com/elson/lunchmoney-addon) |
