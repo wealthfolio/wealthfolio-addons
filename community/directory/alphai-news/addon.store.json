@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "alphai-news",
+  "name": "AlphAI News",
+  "description": "News for your holdings from AlphAI: stories scored 1-10 with per-company sentiment, plus SEC insider trades, 8-K and 6-K filings and upcoming earnings dates. Needs an AlphAI API key; a free key allows 100 requests a day. Stories cannot be opened in Wealthfolio 3.13.",
+  "author": {
+    "name": "AlphAI",
+    "url": "https://alphai.io/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "news",
+    "portfolio",
+    "sentiment"
+  ],
+  "commercialModel": "external-service-required",
+  "repository": "https://github.com/makeev/alphai-wealthfolio",
+  "privacyUrl": "https://github.com/makeev/alphai-wealthfolio/blob/main/PRIVACY.md"
+}
