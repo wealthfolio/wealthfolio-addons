@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-30T19:46:14.362Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -1095,6 +1095,59 @@
       "notices": [
         "not-investment-advice"
       ],
+      "problems": [],
+      "warnings": []
+    },
+    "polish-treasury-bonds": {
+      "id": "polish-treasury-bonds",
+      "runtimeId": "polish-treasury-bonds",
+      "repository": "https://github.com/dsyncerek/wealthfolio-polish-treasury-bonds",
+      "defaultBranch": "main",
+      "commit": "cbda9c08f35257842211a10f3aa6e3bdf5f78881",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-30",
+      "manifest": {
+        "name": "Polish Treasury Bonds",
+        "version": "1.3.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find the accounts that hold treasury bonds"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Read bond positions and their purchase dates (lots)"
+          },
+          {
+            "category": "assets",
+            "purpose": "Check whether an unrecognised asset is a bond"
+          },
+          {
+            "category": "quotes",
+            "purpose": "Read stored manual prices and write the daily bond value as a manual quote"
+          },
+          {
+            "category": "network",
+            "purpose": "Download the monthly CPI (inflation) file from stat.gov.pl (GUS)"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "stat.gov.pl"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [],
       "problems": [],
       "warnings": []
     },
