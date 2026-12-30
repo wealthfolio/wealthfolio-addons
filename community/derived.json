@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-30T16:32:12.917Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -1318,6 +1318,51 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.6.2."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "term-deposits": {
+      "id": "term-deposits",
+      "runtimeId": "term-deposits",
+      "repository": "https://github.com/nhannb/wealthfolio-fructus-addon",
+      "defaultBranch": "main",
+      "commit": "980fd9eeb609dc3f13fcc3c8692f7525cff8e536",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-30",
+      "manifest": {
+        "name": "Fructus Cash & Deposits",
+        "version": "0.8.1",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "List your cash accounts, where terms are held"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Each account's balance, to check its terms fit in it"
+          },
+          {
+            "category": "activities",
+            "purpose": "Read Interest activities to match the bank's payments to terms; record a payment as an Interest activity only when you turn that on in the add-on's settings and press its button"
+          },
+          {
+            "category": "files",
+            "purpose": "Save a CSV export, or your templates exported as a rule pack, where you choose"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
       },
       "notices": [],
       "problems": [],
