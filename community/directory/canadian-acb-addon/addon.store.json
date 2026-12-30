@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schemas/addon-store.schema.json",
   "id": "canadian-acb-addon",
-  "name": "Canadian ACB",
-  "description": "Works out Canadian adjusted cost base (ACB) per person across taxable accounts, flags superficial losses before and after a sale, spouse and registered accounts included, and lists each year's sales with a CSV in Schedule 3's columns. Uses Bank of Canada exchange rates. Read-only. Not tax advice.",
+  "name": "Canadian Tax Toolkit",
+  "description": "Canadian adjusted cost base (ACB) per person across taxable accounts, superficial losses before and after a sale, T3 slip adjustments, Schedule 3 sales list and Form T1135 totals. Uses Bank of Canada exchange rates. Never changes your transactions. Not tax advice.",
   "author": {
     "name": "dnswus",
     "url": "https://github.com/dnswus"
