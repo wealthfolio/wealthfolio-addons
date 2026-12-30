@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/addon-store.schema.json",
   "id": "alphai-news",
   "name": "AlphAI News",
-  "description": "News for your holdings from AlphAI: stories scored 1-10 with per-company sentiment, plus SEC insider trades, 8-K and 6-K filings and upcoming earnings dates. Needs an AlphAI API key; a free key allows 100 requests a day. Stories cannot be opened in Wealthfolio 3.13.",
+  "description": "AlphAI scores news about your holdings from 1 to 10 and shows sentiment for each company. The feed also lists insider trades, 8-K and 6-K filings and upcoming earnings dates. Headlines are plain text. Requires an AlphAI API key. The free plan allows 100 requests a day.",
   "author": {
     "name": "AlphAI",
     "url": "https://alphai.io/"

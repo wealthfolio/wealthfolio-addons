@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-30T07:17:12.368Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -51,12 +51,12 @@
       "runtimeId": "alphai-news",
       "repository": "https://github.com/makeev/alphai-wealthfolio",
       "defaultBranch": "main",
-      "commit": "bc4295b68a110a549144d679094282228dccd2f7",
+      "commit": "06a61880313ed8d8bf817426a6c72afcc9c0dd58",
       "license": "MIT",
-      "lastPushedAt": "2026-12-15",
+      "lastPushedAt": "2026-12-30",
       "manifest": {
         "name": "AlphAI News",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "sdkVersion": "3.13.1",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
