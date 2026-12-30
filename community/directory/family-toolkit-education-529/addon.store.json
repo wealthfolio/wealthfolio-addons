@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "family-toolkit-education-529",
+  "name": "529 Education Tracker",
+  "description": "Import PDF or CSV 529 plan statements and track contributions, units, and cost basis.",
+  "author": {
+    "name": "Jonathan Arehart",
+    "url": "https://jarehart.com/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "529",
+    "education",
+    "investments"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/jarehart/wealthfolio-529-tracker",
+  "supportUrl": "https://github.com/jarehart/wealthfolio-529-tracker/issues"
+}
