@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:53:47.830Z",
+  "generatedAt": "2026-12-31T23:40:40.477Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -216,12 +216,12 @@
       "runtimeId": "automatio",
       "repository": "https://github.com/automatio-co/automatio-wealthfolio",
       "defaultBranch": "main",
-      "commit": "593926094d52be07968e953762cdf6e30e6585db",
+      "commit": "e7e229b4e364dddc3a2c24ad2cdf2c26918cb7b7",
       "license": "MIT",
       "lastPushedAt": "2026-12-31",
       "manifest": {
         "name": "Automatio",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "sdkVersion": "3.13.1",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
