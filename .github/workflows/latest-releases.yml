@@ -1,0 +1,63 @@
+# wealthfolio.app tells people when a community addon they installed has a new
+# release. This finds those releases once a day and writes them to one file,
+# latest-releases.json, alone on the `latest-releases` branch.
+#
+# It has its own branch because it needs no review: it announces that a
+# publisher released something, with a link to their release page. Nothing is
+# downloaded or installed from it.
+name: Find latest community releases
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-releases
+  cancel-in-progress: false
+
+jobs:
+  releases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # The scripts use only Node itself, so nothing is installed.
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Read the current file
+        run: |
+          if git fetch origin latest-releases; then
+            git show FETCH_HEAD:latest-releases.json > "$RUNNER_TEMP/previous.json"
+            echo "PARENT=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Read each publisher's latest release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          node scripts/latest-releases.mjs
+          --previous "$RUNNER_TEMP/previous.json"
+          --out "$RUNNER_TEMP/latest-releases.json"
+
+      - name: Publish it if it changed
+        run: |
+          if cmp -s "$RUNNER_TEMP/previous.json" "$RUNNER_TEMP/latest-releases.json"; then
+            echo "No new releases."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # A commit holding only this file. Without a parent, on the first run,
+          # the push is refused if the branch exists after all.
+          blob="$(git hash-object -w "$RUNNER_TEMP/latest-releases.json")"
+          tree="$(printf '100644 blob %s\tlatest-releases.json\n' "$blob" | git mktree)"
+          commit="$(git commit-tree "$tree" ${PARENT:+-p "$PARENT"} -m "chore: update latest community releases")"
+          git push origin "$commit:refs/heads/latest-releases"
