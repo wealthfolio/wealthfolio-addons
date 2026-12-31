@@ -1,0 +1,177 @@
+{
+  "addons": {
+    "adanos-sentiment": {
+      "version": "1.2.0",
+      "url": "https://github.com/adanos-software/wealthfolio-adanos-sentiment/releases/tag/v1.2.0",
+      "publishedAt": "2026-12-30T09:19:21.000Z",
+      "minWealthfolioVersion": "3.14.0"
+    },
+    "alphai-news": {
+      "version": "0.1.1",
+      "url": "https://github.com/makeev/alphai-wealthfolio/releases/tag/v0.1.1",
+      "publishedAt": "2026-12-30T07:17:33.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "au-investor-toolkit": {
+      "version": "1.9.0",
+      "url": "https://github.com/bubbletroubles/wealthfolio-au-investor-toolkit/releases/tag/v1.9.0",
+      "publishedAt": "2026-12-30T06:11:08.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "broker-importer": {
+      "version": "3.14.0",
+      "url": "https://github.com/waldonso2/wealthfolio-importer-addon/releases/tag/v3.14.0",
+      "publishedAt": "2026-12-24T11:14:33.000Z",
+      "minWealthfolioVersion": "3.14.0"
+    },
+    "cas-importer": {
+      "version": "3.5.0",
+      "url": "https://github.com/jay-tau/wealthfolio-cas-importer/releases/tag/v3.5.0",
+      "publishedAt": "2026-12-10T21:00:51.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "contributions-chart": {
+      "version": "0.0.2",
+      "url": "https://github.com/cartmanez/wealthfolio-contributions-chart-addon/releases/tag/0.0.2",
+      "publishedAt": "2026-12-08T23:45:32.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "cs2-steam-prices": {
+      "version": "1.2.0",
+      "url": "https://github.com/dsyncerek/wealthfolio-cs2-steam-prices/releases/tag/v1.2.0",
+      "publishedAt": "2026-12-16T07:54:09.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "degiro-importer": {
+      "version": "1.1.0",
+      "url": "https://github.com/shuisman/degiro-importer/releases/tag/v1.1.0",
+      "publishedAt": "2026-09-28T08:47:57.000Z",
+      "minWealthfolioVersion": "3.6.2"
+    },
+    "dividend-tracker-addon": {
+      "version": "1.5.1",
+      "url": "https://github.com/kwaich/dividend-tracker/releases/tag/v1.5.1",
+      "publishedAt": "2026-12-26T08:48:29.000Z",
+      "minWealthfolioVersion": "3.6.0"
+    },
+    "family-toolkit-card-benefits": {
+      "version": "0.1.0",
+      "url": "https://github.com/jarehart/wealthfolio-card-benefits/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-27T15:46:25.000Z",
+      "minWealthfolioVersion": "3.14.1"
+    },
+    "family-toolkit-education-529": {
+      "version": "0.1.0",
+      "url": "https://github.com/jarehart/wealthfolio-529-tracker/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-27T15:46:21.000Z",
+      "minWealthfolioVersion": "3.14.1"
+    },
+    "family-toolkit-gift-cards": {
+      "version": "0.1.0",
+      "url": "https://github.com/jarehart/wealthfolio-gift-cards/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-27T15:46:34.000Z",
+      "minWealthfolioVersion": "3.14.1"
+    },
+    "family-toolkit-private-investments": {
+      "version": "0.1.0",
+      "url": "https://github.com/jarehart/wealthfolio-private-equity-tracker/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-27T15:46:32.000Z",
+      "minWealthfolioVersion": "3.14.1"
+    },
+    "fipe-vehicles": {
+      "version": "0.3.2",
+      "url": "https://github.com/danilopopeye/wealthfolio-fipe/releases/tag/v0.3.2",
+      "publishedAt": "2026-12-30T21:39:39.000Z",
+      "minWealthfolioVersion": "3.14.0"
+    },
+    "hindsight": {
+      "version": "0.4.5",
+      "url": "https://github.com/schabimperle/hindsight/releases/tag/v0.4.5",
+      "publishedAt": "2026-11-26T18:44:08.000Z",
+      "minWealthfolioVersion": "3.12.0"
+    },
+    "ibkr-sync": {
+      "version": "2.0.2",
+      "url": "https://github.com/AleksandrZhukov/wealthfolio-ibkr-sync/releases/tag/v2.0.2",
+      "publishedAt": "2026-12-09T16:00:39.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "lunchmoney-addon": {
+      "version": "0.8.1",
+      "url": "https://github.com/elson/lunchmoney-addon/releases/tag/v0.8.1",
+      "publishedAt": "2026-11-07T22:22:02.000Z",
+      "minWealthfolioVersion": "3.12.0"
+    },
+    "monthly-returns-addon": {
+      "version": "1.1.4",
+      "url": "https://github.com/qsnapper/wealthfolio-monthly-returns-addon/releases/tag/v1.1.4",
+      "publishedAt": "2026-12-10T21:43:23.000Z",
+      "minWealthfolioVersion": "3.12.0"
+    },
+    "myinvestor-importer-addon": {
+      "version": "2.0.0",
+      "url": "https://github.com/blastik/myinvestor-importer-addon/releases/tag/v2.0.0",
+      "publishedAt": "2026-11-03T21:32:06.000Z",
+      "minWealthfolioVersion": "3.12.0"
+    },
+    "openrisk": {
+      "version": "0.1.2",
+      "url": "https://github.com/chenyuan99/openrisk-wealthfolio/releases/tag/v0.1.2",
+      "publishedAt": "2026-12-03T04:36:25.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "rebalancer": {
+      "version": "3.1.0",
+      "url": "https://github.com/ibalboteo/wealthfolio-rebalancer/releases/tag/v3.1.0",
+      "publishedAt": "2026-07-17T18:40:48.000Z",
+      "minWealthfolioVersion": "3.6.0"
+    },
+    "revolut-importer": {
+      "version": "0.8.1",
+      "url": "https://github.com/jaccobroere/wealthfolio-revolut-importer/releases/tag/v0.8.1",
+      "publishedAt": "2026-12-29T21:35:38.000Z",
+      "minWealthfolioVersion": "3.12.0"
+    },
+    "simplefin-sync": {
+      "version": "1.80.0",
+      "url": "https://github.com/Bubbles840/wealthfolio-simplefin-addon/releases/tag/v1.80.0",
+      "publishedAt": "2026-12-04T22:05:35.000Z",
+      "minWealthfolioVersion": "3.8.0"
+    },
+    "simplefin-wealthfolio-addon": {
+      "version": "1.1.3",
+      "url": "https://github.com/christancho/simplefin-wealthfolio-addon/releases/tag/v1.1.3",
+      "publishedAt": "2026-11-30T21:51:45.000Z",
+      "minWealthfolioVersion": "3.6.2"
+    },
+    "trade-republic-importer-addon": {
+      "version": "1.4.2",
+      "url": "https://github.com/blastik/trade-republic-importer-addon/releases/tag/v1.4.2",
+      "publishedAt": "2026-12-30T20:52:50.000Z",
+      "minWealthfolioVersion": "3.9.0"
+    },
+    "value-averaging-addon": {
+      "version": "1.0.0",
+      "url": "https://github.com/WuJoe826/Value-Averaging-Addon/releases/tag/v1.0.0",
+      "publishedAt": "2026-05-06T13:34:36.000Z"
+    },
+    "wealthfolio-skatt": {
+      "version": "1.3.1",
+      "url": "https://github.com/AlexanderBabel/wealthfolio-skatt/releases/tag/v1.3.1",
+      "publishedAt": "2026-12-27T10:15:26.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    },
+    "wealthfolio-transfers": {
+      "version": "0.1.2",
+      "url": "https://github.com/markrickert/wealthfolio-transfer-finder/releases/tag/v0.1.2",
+      "publishedAt": "2026-09-29T02:43:43.000Z",
+      "minWealthfolioVersion": "3.9.0"
+    },
+    "wealthsimple-sync": {
+      "version": "1.0.1",
+      "url": "https://github.com/AleksandrZhukov/wealthfolio-wealthsimple-addon/releases/tag/v1.0.1",
+      "publishedAt": "2026-12-09T15:59:30.000Z",
+      "minWealthfolioVersion": "3.13.0"
+    }
+  }
+}
