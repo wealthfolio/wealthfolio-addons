@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-29T21:35:59.036Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -479,6 +479,47 @@
       "compatibility": {
         "state": "current",
         "detail": "Built against SDK 3.9.0."
+      },
+      "notices": [],
+      "problems": [],
+      "warnings": []
+    },
+    "degiro-statement-importer": {
+      "id": "degiro-statement-importer",
+      "runtimeId": "degiro-statement-importer",
+      "repository": "https://github.com/jaccobroere/wealthfolio-degiro-importer",
+      "defaultBranch": "main",
+      "commit": "30bdd911a5bbdc0d7c0185eb095ac91af755652e",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-29",
+      "manifest": {
+        "name": "DEGIRO Statement Importer",
+        "version": "1.9.0",
+        "sdkVersion": "3.12.0",
+        "minWealthfolioVersion": "3.12.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Read accounts so the user can select the import destination"
+          },
+          {
+            "category": "activities",
+            "purpose": "Validate and import DEGIRO activities, detect prior imports, create securities Wealthfolio does not know yet, and persist ISIN-to-symbol mappings"
+          },
+          {
+            "category": "market-data",
+            "purpose": "Resolve ISINs to exchange instruments during the explicit symbol mapping step"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": false,
+        "externalServices": [],
+        "basis": "It never asked for internet access, so Wealthfolio will not let it connect to anything."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.12.0."
       },
       "notices": [],
       "problems": [],

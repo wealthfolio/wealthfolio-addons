@@ -19,6 +19,7 @@ Listing requirements and the publisher attestation are in
 | Contributions Chart | cartmanez | active | MIT | SDK 3.6+ | [Repo](https://github.com/cartmanez/wealthfolio-contributions-chart-addon) |
 | CS2 Steam Prices | dsyncerek | active | MIT | SDK 3.6+ | [Repo](https://github.com/dsyncerek/wealthfolio-cs2-steam-prices) |
 | DeGiro Importer | shuisman | active | MIT | SDK 3.6+ | [Repo](https://github.com/shuisman/degiro-importer) |
+| DEGIRO Statement Importer | Jacco Broere | active | MIT | SDK 3.6+ | [Repo](https://github.com/jaccobroere/wealthfolio-degiro-importer) |
 | Dividends Importer | kwaich | pending | MIT | SDK 3.6+ | [Repo](https://github.com/kwaich/dividend-tracker) |
 | Wealthfolio Dividend Tracker | ragnarok896209 | pending | none | pre-3.6 — rebuild needed | [Repo](https://github.com/ragnarok-89/Wealthfolio-Dividend-Tracker) |
 | Credit Card Benefits Tracker | Jonathan Arehart | active | MIT | SDK 3.6+ | [Repo](https://github.com/jarehart/wealthfolio-card-benefits) |

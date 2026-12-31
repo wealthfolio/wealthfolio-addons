@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "degiro-statement-importer",
+  "name": "DEGIRO Statement Importer",
+  "description": "Import DEGIRO account statements into Wealthfolio, based on shuisman's DeGiro Importer. Supports buys, sells, dividends, taxes, fees and FX conversions, with duplicate-safe re-imports and an in-app review step for rows that need attention.",
+  "author": {
+    "name": "Jacco Broere",
+    "url": "https://github.com/jaccobroere"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["import", "csv", "activities", "degiro"],
+  "commercialModel": "free",
+  "repository": "https://github.com/jaccobroere/wealthfolio-degiro-importer",
+  "supportUrl": "https://github.com/jaccobroere/wealthfolio-degiro-importer/issues",
+  "privacyUrl": "https://github.com/jaccobroere/wealthfolio-degiro-importer/blob/main/docs/PRIVACY.md"
+}
