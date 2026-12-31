@@ -146,6 +146,7 @@ Reading the outside world is a separate job:
 | `pnpm validate:addons` | every pull request | no |
 | `pnpm derive:community` | when a maintainer adds or updates a listing | yes |
 | `.github/workflows/refresh-derived.yml` | weekly, automatically | yes |
+| `.github/workflows/latest-releases.yml` | daily, automatically | yes |
 
 The weekly job re-reads every publisher repository and opens a pull request if
 anything moved — a licence added or removed, a repository renamed, an addon
@@ -165,6 +166,22 @@ pnpm bundle:official
 
 If you are moving an addon from the old app repository layout, read
 [docs/repository-migration.md](docs/repository-migration.md) first.
+
+## Announcing a new version of your addon
+
+Wealthfolio tells people when a community addon they installed has a new
+release, and links to your release page. They download and install it
+themselves. You don't need to change your listing. A daily job reads your latest
+GitHub release and announces it when:
+
+- the release is published, and not marked as a pre-release;
+- its tag is a version, such as `v1.2.0` or `1.2.0`;
+- `manifest.json` at that tag has the same version;
+- the release has a `.zip` attached.
+
+If your version isn't announced, the log of the
+[latest run](https://github.com/wealthfolio/wealthfolio-addons/actions/workflows/latest-releases.yml)
+says why.
 
 ## Publishing a merged listing (maintainers)
 

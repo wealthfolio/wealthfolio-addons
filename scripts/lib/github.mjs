@@ -81,3 +81,8 @@ export async function fetchFile({ owner, repo }, filePath, ref) {
   if (!data?.content) return null;
   return Buffer.from(data.content, "base64").toString("utf8");
 }
+
+/** The release GitHub marks as latest (never a draft or pre-release), or null. */
+export async function fetchLatestRelease({ owner, repo }) {
+  return request(`repos/${owner}/${repo}/releases/latest`);
+}
