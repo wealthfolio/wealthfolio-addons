@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:43:52.323Z",
+  "generatedAt": "2026-12-31T12:20:08.813Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -719,12 +719,12 @@
       "runtimeId": "obligacje-polske",
       "repository": "https://github.com/xEska1337/Polish-treasury-bonds-tracking-addon",
       "defaultBranch": "main",
-      "commit": "d76f027ea071483fe78c1e27ccaa8297238bea9c",
+      "commit": "a2d6fba9c6998a910d90ecf09b2566fed052a35b",
       "license": "Apache-2.0",
-      "lastPushedAt": "2026-12-14",
+      "lastPushedAt": "2026-12-31",
       "manifest": {
         "name": "Polish Treasury Bonds",
-        "version": "1.0.12",
+        "version": "1.0.13",
         "sdkVersion": "3.13.1",
         "minWealthfolioVersion": "3.13.0",
         "permissions": [
@@ -738,7 +738,7 @@
           },
           {
             "category": "quotes",
-            "purpose": "Write the computed bond value as a manual quote"
+            "purpose": "Read existing quotes to skip populated days and write the computed bond value as a manual quote"
           },
           {
             "category": "network",
