@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "canadian-acb-addon",
+  "name": "Canadian Tax Toolkit",
+  "description": "Canadian adjusted cost base (ACB) per person across taxable accounts, superficial losses before and after a sale, T3 slip adjustments, Schedule 3 sales list and Form T1135 totals. Uses Bank of Canada exchange rates. Never changes your transactions. Not tax advice.",
+  "author": {
+    "name": "dnswus",
+    "url": "https://github.com/dnswus"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": [
+    "tax",
+    "capital-gains",
+    "acb",
+    "canada"
+  ],
+  "commercialModel": "free",
+  "repository": "https://github.com/dnswus/wealthfolio-canadian-acb",
+  "supportUrl": "https://github.com/dnswus/wealthfolio-canadian-acb/issues"
+}
