@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/addon-store.schema.json",
+  "id": "automatio",
+  "name": "Automatio",
+  "description": "Tick holdings, write a question, and an AI agent at automatio.ai searches the web, reads pages and answers in the app. Sends your question and the names and symbols you ticked, never amounts or account names. Needs an Automatio API key; an account is free to start. Answers are not investment advice.",
+  "author": {
+    "name": "Automatio",
+    "url": "https://automatio.ai/"
+  },
+  "trust": "community",
+  "status": "active",
+  "tags": ["research", "news", "holdings"],
+  "commercialModel": "external-service-required",
+  "repository": "https://github.com/automatio-co/automatio-wealthfolio",
+  "privacyUrl": "https://automatio.ai/privacy"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:12:11.665Z",
+  "generatedAt": "2026-12-31T22:53:47.830Z",
   "addons": {
     "adanos-sentiment": {
       "id": "adanos-sentiment",
@@ -208,6 +208,59 @@
       "notices": [
         "not-tax-advice"
       ],
+      "problems": [],
+      "warnings": []
+    },
+    "automatio": {
+      "id": "automatio",
+      "runtimeId": "automatio",
+      "repository": "https://github.com/automatio-co/automatio-wealthfolio",
+      "defaultBranch": "main",
+      "commit": "593926094d52be07968e953762cdf6e30e6585db",
+      "license": "MIT",
+      "lastPushedAt": "2026-12-31",
+      "manifest": {
+        "name": "Automatio",
+        "version": "1.0.0",
+        "sdkVersion": "3.13.1",
+        "minWealthfolioVersion": "3.13.0",
+        "permissions": [
+          {
+            "category": "accounts",
+            "purpose": "Find your active accounts, to list what they hold"
+          },
+          {
+            "category": "portfolio",
+            "purpose": "Show the names and symbols of your holdings, so that you can choose which ones to ask about"
+          },
+          {
+            "category": "secrets",
+            "purpose": "Keep your Automatio API key in Wealthfolio's secret store; the add-on never reads it back"
+          },
+          {
+            "category": "network",
+            "purpose": "Send your question to automatio.ai and fetch the answer"
+          },
+          {
+            "category": "external-links",
+            "purpose": "Open the page at automatio.ai where you make an API key"
+          }
+        ]
+      },
+      "dataHandling": {
+        "userDataLeavesDevice": true,
+        "externalServices": [
+          {
+            "host": "automatio.ai"
+          }
+        ],
+        "basis": "It asked for internet access and can reach the sites listed here, if you allow that when you install it."
+      },
+      "compatibility": {
+        "state": "current",
+        "detail": "Built against SDK 3.13.1."
+      },
+      "notices": [],
       "problems": [],
       "warnings": []
     },
