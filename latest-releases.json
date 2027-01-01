@@ -25,9 +25,9 @@
       "minWealthfolioVersion": "3.14.0"
     },
     "cas-importer": {
-      "version": "3.5.0",
-      "url": "https://github.com/jay-tau/wealthfolio-cas-importer/releases/tag/v3.5.0",
-      "publishedAt": "2026-12-10T21:00:51.000Z",
+      "version": "3.6.0",
+      "url": "https://github.com/jay-tau/wealthfolio-cas-importer/releases/tag/v3.6.0",
+      "publishedAt": "2026-12-31T19:28:40.000Z",
       "minWealthfolioVersion": "3.13.0"
     },
     "contributions-chart": {
